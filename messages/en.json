@@ -1,0 +1,84 @@
+{
+  "common": {},
+  "Home": { "title": "Home" },
+  "Header": {
+    "product": "Product",
+    "features": "Features",
+    "testimonials": "Testimonials",
+    "whyUs": "Why Us",
+    "contact": "Contact"
+  },
+  "HeroSection": {
+    "title": "Shop Smarter with SnapCart",
+    "subtitle": "New Era of Shopping",
+    "description": "Skip the cart, skip the forms. Order your favorite products instantly via WhatsApp. Experience the ultimate frictionless shopping journey.",
+    "browserProducts": "Browse Products"
+  },
+  "HowItWork": {
+    "title": "How It Works",
+    "subtitle": "Three simple steps to get your favorites delivered to your doorstep.",
+    "step1": "1. Browse",
+    "step2": "2. Click",
+    "step3": "3. Confirm",
+    "step1Description": "Explore our curated collection of premium products across all categories.",
+    "step2Description": "Hit the WhatsApp button on any product to start a direct chat with our team.",
+    "step3Description": "Provide your details in chat and we'll handle the rest. Pure simplicity."
+  },
+  "FetureProducts": {
+    "title": "Featured Products",
+    "subtitle": "Our hand-picked selections for the season.",
+    "viewAll": "View All"
+  },
+  "Products": {
+    "title": "All products",
+    "orderWhatsApp": "Order on WhatsApp"
+  },
+  "WhyUs": {
+    "title": "Why Choose SnapCart?",
+    "subtitle": "We've re-imagined the e-commerce experience to be as simple as texting a friend. No more forgotten passwords, no more complex forms—just the products you love, delivered through the platform you use every day.",
+    "title1": "Transparent pricing with no hidden fees",
+    "title2": "Lightning fast delivery within 24-48 hours",
+    "title3": "Hassle-free return policy",
+    "feature1": "Fast Ordering",
+    "feature2": "No Accounts",
+    "feature3": "Cash on Delivery",
+    "feature4": "Instant Support",
+    "desc1": "Send a message and you're done in seconds.",
+    "desc2": "Skip lengthy signups and complicated checkouts.",
+    "desc3": "Pay only when you hold the product in hand.",
+    "desc4": "Real humans ready to help on WhatsApp 24/7."
+  },
+  "Testimonials": {
+    "title": "Loved by Customers"
+  },
+  "CTA": {
+    "orderWhatsApp": "Order via WhatsApp",
+    "title": "Start Ordering Now",
+    "subtitle": "Join thousands of happy customers who simplified their shopping today."
+  },
+  "seo": {
+    "home": {
+      "title": "SnapCart",
+      "description": "Skip the cart, skip the forms. Order your favorite products instantly via WhatsApp. Experience the ultimate frictionless shopping journey.",
+      "keywords": [
+        "SnapCart",
+        "Shop Smarter",
+        "Frictionless Shopping",
+        "WhatsApp Shopping",
+        "Instant Shopping"
+      ]
+    },
+    "products": {
+      "title": "Products | SnapCart",
+      "description": "Browse our curated collection of premium products across all categories. Order your favorite products instantly via WhatsApp. Experience the ultimate frictionless shopping journey. Skip the cart, skip the forms. Order your favorite products instantly via WhatsApp. Experience the ultimate frictionless shopping journey.",
+      "keywords": [
+        "SnapCart Products",
+        "Premium Products",
+        "Curated Products",
+        "Frictionless Shopping",
+        "WhatsApp Shopping",
+        "Instant Shopping"
+      ]
+    }
+  }
+}

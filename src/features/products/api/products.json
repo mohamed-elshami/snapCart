@@ -1,0 +1,230 @@
+{
+  "categories": [
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "description": "Crunchy bites for any time of day."
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "description": "Drinks to refresh and energize."
+    },
+    {
+      "id": "dairy",
+      "name": "Dairy & Eggs",
+      "description": "Fresh dairy and morning essentials."
+    },
+    {
+      "id": "pantry",
+      "name": "Pantry Staples",
+      "description": "Oils, grains, and cooking basics."
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "description": "Start your day the right way."
+    },
+    {
+      "id": "healthy",
+      "name": "Healthy Picks",
+      "description": "Better-for-you options."
+    }
+  ],
+  "products": [
+    {
+      "id": "snk-chips-01",
+      "name": "Sea Salt Potato Chips",
+      "description": "Thin-cut chips with a light sea salt finish.",
+      "price": 49,
+      "currency": "EGP",
+      "categoryId": "snacks",
+      "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "snk-choc-02",
+      "name": "Dark Chocolate Bar",
+      "description": "70% cocoa, rich and smooth.",
+      "price": 85,
+      "currency": "EGP",
+      "categoryId": "snacks",
+      "image": "https://images.unsplash.com/photo-1553452118-621e1f860f43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "snk-nuts-03",
+      "name": "Roasted Mixed Nuts",
+      "description": "Almonds, cashews, and walnuts, lightly salted.",
+      "price": 120,
+      "currency": "EGP",
+      "categoryId": "snacks",
+      "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bev-coffee-01",
+      "name": "Cold Brew Coffee",
+      "description": "Slow-steeped, ready to drink.",
+      "price": 65,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "bev-juice-02",
+      "name": "Fresh Orange Juice",
+      "description": "Not from concentrate, 1L bottle.",
+      "price": 55,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1621506289937-a58e489b0158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bev-water-03",
+      "name": "Sparkling Mineral Water",
+      "description": "Naturally carbonated, pack of 6.",
+      "price": 90,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bev-tea-04",
+      "name": "Green Tea Bags",
+      "description": "Organic sencha, 25 bags.",
+      "price": 42,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "dry-milk-01",
+      "name": "Whole Milk 1L",
+      "description": "Farm-fresh, pasteurized.",
+      "price": 38,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "dry-cheese-02",
+      "name": "Aged Cheddar Block",
+      "description": "Sharp cheddar, perfect for sandwiches.",
+      "price": 145,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "dry-yogurt-03",
+      "name": "Greek Yogurt",
+      "description": "Thick, high-protein, plain 500g.",
+      "price": 52,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "dry-eggs-04",
+      "name": "Free-Range Eggs",
+      "description": "Dozen large brown eggs.",
+      "price": 95,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-rice-01",
+      "name": "Basmati Rice 2kg",
+      "description": "Long grain, aromatic.",
+      "price": 110,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-pasta-02",
+      "name": "Bronze-Cut Penne",
+      "description": "Durum wheat pasta, 500g.",
+      "price": 48,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1551462147-c0aea6f10d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-oil-03",
+      "name": "Extra Virgin Olive Oil",
+      "description": "Cold-pressed, 500ml glass bottle.",
+      "price": 220,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-honey-04",
+      "name": "Raw Wildflower Honey",
+      "description": "Unfiltered, 350g jar.",
+      "price": 175,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784a8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "brk-cereal-01",
+      "name": "Whole Grain Cereal",
+      "description": "Low sugar, fortified with vitamins.",
+      "price": 88,
+      "currency": "EGP",
+      "categoryId": "breakfast",
+      "image": "https://images.unsplash.com/photo-1526318472351-c75fcf070305?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "brk-granola-02",
+      "name": "Crunchy Granola",
+      "description": "Oats, honey, and dried berries.",
+      "price": 72,
+      "currency": "EGP",
+      "categoryId": "breakfast",
+      "image": "https://images.unsplash.com/photo-1517686469429-8bdb0886339c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "brk-toast-03",
+      "name": "Sourdough Loaf",
+      "description": "Baked daily, artisan style.",
+      "price": 45,
+      "currency": "EGP",
+      "categoryId": "breakfast",
+      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hlt-salad-01",
+      "name": "Garden Salad Mix",
+      "description": "Washed and ready to eat, 250g.",
+      "price": 35,
+      "currency": "EGP",
+      "categoryId": "healthy",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hlt-avo-02",
+      "name": "Ripe Avocados",
+      "description": "Pack of 4, Hass variety.",
+      "price": 130,
+      "currency": "EGP",
+      "categoryId": "healthy",
+      "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hlt-berries-03",
+      "name": "Mixed Berries",
+      "description": "Strawberries, blueberries, raspberries.",
+      "price": 155,
+      "currency": "EGP",
+      "categoryId": "healthy",
+      "image": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}
