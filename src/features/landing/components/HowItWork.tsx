@@ -15,7 +15,7 @@ export default async function HowItWork() {
         </p>
       </article>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-16">
+      <div className="flex justify-center  lg:items-stretch items-center  lg:flex-row flex-col gap-8 mt-16">
         {/* step 1 */}
         <div className="flex flex-col items-center gap-6 bg-white dark:bg-black rounded-xl p-8 max-w-[390px] drop-shadow-2xl w-full">
           <div className="bg-primary size-16 rounded-xl rotate-12 flex items-center justify-center">
