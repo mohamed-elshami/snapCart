@@ -59,7 +59,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html
       lang={locale}
-      dir={"ltr"}
+      dir={locale === "ar" ? "rtl" : "ltr"}
       className={`${inter.variable} ${manrope.variable}`}
     >
       <body

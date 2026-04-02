@@ -1,0 +1,230 @@
+{
+  "categories": [
+    {
+      "id": "snacks",
+      "name": "وجبات خفيفة",
+      "description": "لقيمات مقرمشة لأي وقت في اليوم."
+    },
+    {
+      "id": "beverages",
+      "name": "مشروبات",
+      "description": "مشروبات منعشة تمنحك طاقة."
+    },
+    {
+      "id": "dairy",
+      "name": "الألبان والبيض",
+      "description": "ألبان طازجة وأساسيّات الصباح."
+    },
+    {
+      "id": "pantry",
+      "name": "أساسيات المطبخ",
+      "description": "زيوت وحبوب وأساسيّات الطبخ."
+    },
+    {
+      "id": "breakfast",
+      "name": "الفطور",
+      "description": "ابدأ يومك بالطريقة الصحيحة."
+    },
+    {
+      "id": "healthy",
+      "name": "خيارات صحية",
+      "description": "خيارات أفضل لصحتك."
+    }
+  ],
+  "products": [
+    {
+      "id": "snk-chips-01",
+      "name": "رقائق بطاطس بملح البحر",
+      "description": "رقائق مقطعة بشكل رفيع بلمسة خفيفة من ملح البحر.",
+      "price": 49,
+      "currency": "EGP",
+      "categoryId": "snacks",
+      "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "snk-choc-02",
+      "name": "لوح شوكولاتة داكنة",
+      "description": "كاكاو 70%، غني وناعم.",
+      "price": 85,
+      "currency": "EGP",
+      "categoryId": "snacks",
+      "image": "https://images.unsplash.com/photo-1553452118-621e1f860f43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "snk-nuts-03",
+      "name": "مكسرات مشكلة محمصة",
+      "description": "لوز وكاجو وجوز، مملحة بشكل خفيف.",
+      "price": 120,
+      "currency": "EGP",
+      "categoryId": "snacks",
+      "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bev-coffee-01",
+      "name": "قهوة كولد برو",
+      "description": "محضرة بالنقع البارد وبطيئة التحضير، جاهزة للشرب.",
+      "price": 65,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "bev-juice-02",
+      "name": "عصير برتقال طازج",
+      "description": "غير مركز، عبوة 1 لتر.",
+      "price": 55,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1621506289937-a58e489b0158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bev-water-03",
+      "name": "مياه معدنية فوارة",
+      "description": "فوارة طبيعيًا، عبوة من 6 زجاجات.",
+      "price": 90,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bev-tea-04",
+      "name": "أكياس شاي أخضر",
+      "description": "سينشا عضوي، 25 كيسًا.",
+      "price": 42,
+      "currency": "EGP",
+      "categoryId": "beverages",
+      "image": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "dry-milk-01",
+      "name": "حليب كامل الدسم 1 لتر",
+      "description": "طازج من المزرعة ومبستر.",
+      "price": 38,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "dry-cheese-02",
+      "name": "قطعة شيدر معتّق",
+      "description": "شيدر قوي النكهة، مثالي للسندويتشات.",
+      "price": 145,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "dry-yogurt-03",
+      "name": "زبادي يوناني",
+      "description": "قوام كثيف وغني بالبروتين، 500 جم بدون نكهة.",
+      "price": 52,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "dry-eggs-04",
+      "name": "بيض بلدي حر",
+      "description": "دستة بيض بني كبير.",
+      "price": 95,
+      "currency": "EGP",
+      "categoryId": "dairy",
+      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-rice-01",
+      "name": "أرز بسمتي 2 كجم",
+      "description": "حبوب طويلة وعطرية.",
+      "price": 110,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-pasta-02",
+      "name": "بيني برونزية القَطع",
+      "description": "مكرونة قمح صلب، 500 جم.",
+      "price": 48,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1551462147-c0aea6f10d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-oil-03",
+      "name": "زيت زيتون بكر ممتاز",
+      "description": "معصور على البارد، زجاجة 500 مل.",
+      "price": 220,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pan-honey-04",
+      "name": "عسل زهور برّي خام",
+      "description": "غير مُصفّى، عبوة 350 جم.",
+      "price": 175,
+      "currency": "EGP",
+      "categoryId": "pantry",
+      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784a8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "brk-cereal-01",
+      "name": "حبوب إفطار كاملة",
+      "description": "قليلة السكر ومدعمة بالفيتامينات.",
+      "price": 88,
+      "currency": "EGP",
+      "categoryId": "breakfast",
+      "image": "https://images.unsplash.com/photo-1526318472351-c75fcf070305?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "featured": true
+    },
+    {
+      "id": "brk-granola-02",
+      "name": "جرانولا مقرمشة",
+      "description": "شوفان وعسل وتوت مجفف.",
+      "price": 72,
+      "currency": "EGP",
+      "categoryId": "breakfast",
+      "image": "https://images.unsplash.com/photo-1517686469429-8bdb0886339c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "brk-toast-03",
+      "name": "خبز ساوردو",
+      "description": "يُخبز يوميًا بالطريقة الحرفية.",
+      "price": 45,
+      "currency": "EGP",
+      "categoryId": "breakfast",
+      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hlt-salad-01",
+      "name": "خليط سلطة خضراء",
+      "description": "مغسول وجاهز للأكل، 250 جم.",
+      "price": 35,
+      "currency": "EGP",
+      "categoryId": "healthy",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hlt-avo-02",
+      "name": "أفوكادو ناضج",
+      "description": "عبوة من 4 حبات، نوع هاس.",
+      "price": 130,
+      "currency": "EGP",
+      "categoryId": "healthy",
+      "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hlt-berries-03",
+      "name": "توت مشكل",
+      "description": "فراولة وتوت أزرق وتوت العليق.",
+      "price": 155,
+      "currency": "EGP",
+      "categoryId": "healthy",
+      "image": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}

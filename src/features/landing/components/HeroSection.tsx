@@ -9,7 +9,7 @@ export default async function heroSection() {
   const t = await getTranslations("HeroSection");
   return (
     <section
-      className="min-h-[75dvh] w-full bg-white dark:bg-black  pt-24 flex items-center justify-center px-5 md:px-0"
+      className="min-h-[75dvh] w-full bg-white dark:bg-black  pt-24 pb-10 flex items-center justify-center px-5 md:px-0  relative"
       aria-labelledby="snapcart"
     >
       <div className="grid grid-cols-1 lg:grid-cols-2  gap-10 items-center container mx-auto relative">
@@ -33,7 +33,7 @@ export default async function heroSection() {
           <h2 className="lg:text-lg md:text-base text-sm font-medium font-sans text-secondary/70">
             {t("description")}
           </h2>
-          <div className="flex items-center gap-10 mt-4">
+          <div className="flex items-center sm:flex-row flex-col  sm:gap-10 gap-4 mt-4">
             <CTAW />
             <Link
               href="#fetureProducts"
@@ -45,7 +45,7 @@ export default async function heroSection() {
         </div>
         <div
           className="flex items-center w-full justify-center 
-          lg:static absolute top-1/2 inset-s-1/2  -translate-y-1/2 lg:translate-y-0 -translate-x-1/2 lg:translate-x-0   "
+          lg:static absolute top-1/2 inset-s-1/2  -translate-y-1/2 lg:translate-y-0 rtl:translate-x-1/2 rtl:lg:translate-x-0 -translate-x-1/2 lg:translate-x-0   "
         >
           <Image
             src="/snapCartLogo.png"

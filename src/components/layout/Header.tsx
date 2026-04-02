@@ -16,6 +16,7 @@ import {
 } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 import { useThemeStore } from "@/store";
+import SwitchLang from "../shared/SwitchLang";
 
 const navLinkClassName =
   "text-sm font-bold uppercase font-manrope after:content-[''] after:block after:w-full after:h-0.5 after:bg-primary after:rounded-full after:transition-all after:duration-300 hover:after:scale-x-100 after:scale-x-0 relative after:origin-left";
@@ -101,6 +102,7 @@ export default function Header() {
             <Moon className="size-5 cursor-pointer " aria-hidden />
           )}
         </Button>
+        <SwitchLang />
         <CTAW onlyIcon />
         <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
           <SheetTrigger asChild>

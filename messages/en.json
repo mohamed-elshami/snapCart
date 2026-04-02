@@ -56,6 +56,25 @@
     "title": "Start Ordering Now",
     "subtitle": "Join thousands of happy customers who simplified their shopping today."
   },
+  "Footer": {
+    "brandDescription": "Revolutionizing the way you shop. We bring the store to your favorite chat application.",
+    "shopTitle": "Shop",
+    "browseProducts": "Browse Products",
+    "howItWorks": "How it Works",
+    "featuredItems": "Featured Items",
+    "whatsAppStore": "WhatsApp Store",
+    "companyTitle": "Company",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "contactUs": "Contact Us",
+    "faqs": "FAQs",
+    "newsletterTitle": "Newsletter",
+    "newsletterSubtitle": "Stay updated with our latest drops.",
+    "emailAddress": "Email address",
+    "subscribe": "Subscribe",
+    "copyright": "Copyright © {year} SnapCart. All rights reserved.",
+    "poweredBy": "Powered by"
+  },
   "seo": {
     "home": {
       "title": "SnapCart",

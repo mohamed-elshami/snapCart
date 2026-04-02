@@ -1,5 +1,5 @@
 import React from "react";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/lib/i18n/navigation";
 import { DynamicIcon } from "lucide-react/dynamic";
 import { ProductCard } from "@/features/products/components/ProductCard";
@@ -8,7 +8,8 @@ import { getFeaturedProducts } from "@/features/products/lib/products.data";
 export default async function fetureProducts() {
   const t = await getTranslations("FetureProducts");
   const tProducts = await getTranslations("Products");
-  const featured = getFeaturedProducts(4);
+  const locale = (await getLocale()) as "en" | "ar";
+  const featured = getFeaturedProducts(4, locale);
 
   return (
     <section

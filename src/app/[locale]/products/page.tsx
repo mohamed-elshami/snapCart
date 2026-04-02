@@ -31,9 +31,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-export default async function ProductsPage() {
+export default async function ProductsPage({ params }: Props) {
   const t = await getTranslations("Products");
-  const categories = getCategories();
+  const { locale } = await params;
+  const categories = getCategories(locale);
 
   return (
     <main className="container mx-auto px-4 py-32 md:px-6 ">
@@ -42,7 +43,7 @@ export default async function ProductsPage() {
       </h1>
       <div className="flex flex-col gap-16">
         {categories.map((category) => {
-          const items = getProductsByCategory(category.id);
+          const items = getProductsByCategory(category.id, locale);
           if (items.length === 0) return null;
           return (
             <section
