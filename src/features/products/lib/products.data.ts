@@ -1,8 +1,9 @@
 import catalog from "@/features/products/api/products.json";
 import catalogAr from "@/features/products/api/products.ar.json";
 import type { Product, ProductCategory, ProductsCatalog } from "@/features/products/types/products.types";
+import { Locale } from "next-intl";
 
-type CatalogLocale = "en" | "ar";
+type CatalogLocale = Locale;
 
 const dataEn = catalog as ProductsCatalog;
 const dataAr = catalogAr as ProductsCatalog;

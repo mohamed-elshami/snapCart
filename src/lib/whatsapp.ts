@@ -20,7 +20,7 @@ function appOrigin() {
  * WhatsApp “click to chat” for web. Encodes `text` safely (including newlines).
  * @see https://faq.whatsapp.com/general/chats/how-to-use-click-to-chat
  */
-export function waMeUrl(text: string) {
+export function waMeUrl(text: string, _opts?: { locale?: string }) {
   const url = new URL(`https://wa.me/${WHATSAPP_PHONE_E164}`);
   url.searchParams.set("text", text);
   return url.toString();
@@ -35,6 +35,7 @@ export function productOrderWaUrl(
   product: WhatsAppOrderProduct,
   opts: { locale: string }
 ) {
+  const isArabic = opts.locale === "ar";
   const origin = appOrigin();
   const productPage = origin
     ? `${origin}/${opts.locale}/products#${product.id}`
@@ -46,27 +47,27 @@ export function productOrderWaUrl(
       : product.description;
 
   const lines = [
-    "Hi SnapCart!",
+    isArabic ? "مرحبًا SnapCart!" : "Hi SnapCart!",
     "",
-    "I'd like to order this product:",
+    isArabic ? "أرغب في طلب هذا المنتج:" : "I'd like to order this product:",
     "",
-    `Photo (open link): ${product.image}`,
+    `${isArabic ? "الصورة (افتح الرابط)" : "Photo (open link)"}: ${product.image}`,
     "",
-    `Product: ${product.name}`,
-    `Code: ${product.id}`,
-    `Price: ${product.price} ${product.currency}`,
+    `${isArabic ? "المنتج" : "Product"}: ${product.name}`,
+    `${isArabic ? "الكود" : "Code"}: ${product.id}`,
+    `${isArabic ? "السعر" : "Price"}: ${product.price} ${product.currency}`,
     "",
-    "Description:",
+    isArabic ? "الوصف:" : "Description:",
     desc,
     "",
   ];
 
   if (productPage) {
-    lines.push(`Product page: ${productPage}`);
+    lines.push(`${isArabic ? "صفحة المنتج" : "Product page"}: ${productPage}`);
     lines.push("");
   }
 
-  lines.push("Quantity:");
+  lines.push(isArabic ? "الكمية:" : "Quantity:");
 
   return waMeUrl(lines.join("\n"));
 }

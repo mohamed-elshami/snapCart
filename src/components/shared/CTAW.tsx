@@ -9,6 +9,7 @@ import {
   type WhatsAppOrderProduct,
 } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
+import { Link } from "@/lib/i18n/navigation";
 
 type Props = {
   onlyIcon?: boolean;
@@ -22,8 +23,6 @@ type Props = {
   className?: string;
 };
 
-const DEFAULT_MESSAGE = "Hello, I have a question about your product";
-
 const linkBaseClass =
   "flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-2 text-center text-sm font-medium text-accent-foreground shadow-sm shadow-accent/20 transition-all duration-300 hover:bg-accent/90 hover:shadow-md";
 
@@ -35,19 +34,21 @@ export default function CTAW({
 }: Props) {
   const t = useTranslations("CTA");
   const locale = useLocale();
+  const defaultMessage = t("defaultMessage");
 
   const href = single
     ? productOrderWaUrl(single, { locale })
-    : waMeUrl(DEFAULT_MESSAGE);
+    : waMeUrl(defaultMessage, { locale });
 
   const label = orderLabel ?? t("orderWhatsApp");
 
   return (
-    <a
+    <Link
       href={href}
       target="_blank"
       rel="noopener noreferrer"
       className={cn(linkBaseClass, onlyIcon && "shrink-0", className)}
+      locale={locale}
     >
       {!onlyIcon ? (
         <>
@@ -65,6 +66,6 @@ export default function CTAW({
           xlinkTitle={label}
         />
       )}
-    </a>
+    </Link>
   );
 }

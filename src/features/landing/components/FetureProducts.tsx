@@ -30,7 +30,7 @@ export default async function fetureProducts() {
               className="flex items-center gap-2 text-sm font-bold font-sans text-accent transition-all duration-300 hover:text-accent/80 dark:text-white dark:hover:text-white/80 lg:text-base"
             >
               {t("viewAll")}
-              <DynamicIcon name="arrow-right" size={20} />
+              <DynamicIcon name="arrow-right" className="rtl:rotate-180" size={20} />
             </Link>
           </div>
         </div>

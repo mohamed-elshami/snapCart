@@ -58,7 +58,7 @@ export default async function whyUs() {
   const whyUs = [t("title1"), t("title2"), t("title3")];
 
   return (
-    <section 
+    <section
       className="container mx-auto py-24 lg:py-[96px] grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-16 xl:gap-[80px] px-5 md:px-0"
       id="whyUs"
     >
@@ -66,7 +66,7 @@ export default async function whyUs() {
         {features.map((item) => (
           <div
             key={item.title}
-            className="flex flex-col gap-4 bg-background rounded-xl p-8 drop-shadow-2xl md:w-fit w-full max-w-[276px] md:max-w-none"
+            className="flex flex-col gap-4 bg-background rounded-xl p-8 drop-shadow-2xl w-full max-w-[276px] md:max-w-none"
           >
             {item.icon}
             <h3 className="text-2xl font-bold font-manrope">{item.title}</h3>

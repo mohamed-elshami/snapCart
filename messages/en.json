@@ -1,6 +1,8 @@
 {
   "common": {},
-  "Home": { "title": "Home" },
+  "Home": {
+    "title": "Home"
+  },
   "Header": {
     "product": "Product",
     "features": "Features",
@@ -54,7 +56,8 @@
   "CTA": {
     "orderWhatsApp": "Order via WhatsApp",
     "title": "Start Ordering Now",
-    "subtitle": "Join thousands of happy customers who simplified their shopping today."
+    "subtitle": "Join thousands of happy customers who simplified their shopping today.",
+    "defaultMessage": "Hello, I have a question about your product"
   },
   "Footer": {
     "brandDescription": "Revolutionizing the way you shop. We bring the store to your favorite chat application.",
